@@ -53,29 +53,6 @@ I love transforming ideas into **compelling digital experiences** through creati
 
 ---
 
-## 📂 Featured Projects
-
-| Project | Stack | Links |
-|---|---|---|
-| 🎓 **Student Attendance Management System** — admin & teacher roles, tick-box attendance, class/daily/monthly reports | React · PHP · MySQL | 🔒 Private |
-| 🏢 **Al-Istiqama LLC** | TypeScript | [Code](https://github.com/omarlibaax/Al-Istiqamallc) · [Live](https://al-istiqamallc.vercel.app) |
-| ✈️ **Al-Istiqama Travel** | JavaScript | [Code](https://github.com/omarlibaax/alistiqama-travel) · [Live](https://alistiqama-travel.vercel.app) |
-| 🩺 **Medical Clearance** | TypeScript | [Code](https://github.com/omarlibaax/Medical-Clearance) · [Live](https://medical-clearance.vercel.app) |
-| 📋 **Project Management System** | TypeScript | [Code](https://github.com/omarlibaax/Project-Management-System) |
-| 🩸 **Blood Bank Management System** | JavaScript | [Code](https://github.com/omarlibaax/Blood-Bank-Management-System) |
-
----
-
-## 📊 GitHub Stats
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=omarlibaax&show_icons=true&theme=tokyonight&count_private=true" alt="Omar's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarlibaax&layout=compact&theme=tokyonight" alt="Top languages" />
-</p>
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=omarlibaax&theme=tokyonight)
-
----
-
 ## 📬 Contact Me
 📍 Hodan District, Mogadishu
 📞 **+252 613 797 589**
